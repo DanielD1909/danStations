@@ -1,0 +1,21 @@
+{
+    "id": "danield1909.danStations",
+    "name": "danStations",
+    "description": "This mod seeks to add mostly realistic station types to Subway Builder.",
+    "version": "1.0.0",
+    "author": {
+		"name": "DanielD1909",
+		"url": "https://github.com/DanielD1909"
+	},
+    "main": "index.js",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/DanielD1909/danStations"
+	},
+	"keywords": [
+		"subway-builder",
+		"mod"
+	],
+	"subwayBuilderVersion": ">=1.0.0"
+}
