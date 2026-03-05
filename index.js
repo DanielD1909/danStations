@@ -28,7 +28,7 @@
 
     api.stations.registerStationType ({
         id: "park-and-run",
-        name: "Park and Ride Station",
+        name: "Park and Ride",
         description: "Approximation of a station with a park and ride",
         catchmentOverride: (car_catchment-5)*60,
         transferRadiusOverride: walkSpeed*(car_walk_radius*60)/driveSpeed,
@@ -39,7 +39,7 @@
 
     api.stations.registerStationType ({
         id: "bus",
-        name: "Bus-Supplemented Station",
+        name: "Bus and Ride",
         description: "Approximation of a station with good local bus connections",
         catchmentOverride: (bus_catchment-5)*60,
         transferRadiusOverride: walkSpeed*(bus_walk_radius*60)/busSpeed,
@@ -50,8 +50,8 @@
 
     api.stations.registerStationType ({
         id: "terminal-commuter",
-        name: "Major Terminus (Commuter Rail)",
-        description: "Penn Station is a good example of this IRL. Bigger transfer radius but more dwell time.",
+        name: "Terminus (CR)",
+        description: "This represents a major commuter rail terminus like in Penn Station.",
         transferRadiusMultiplier: 1.5,
         catchmentOverride: terminus_catchment*60,
         walkSpeedOverride: walkSpeed,
@@ -62,7 +62,7 @@
 
     api.stations.registerStationType ({
         id: "terminal-metro",
-        name: "Major Terminus (Metro)",
+        name: "Terminus (M)",
         description: "This represents transfers from a major commuter rail terminus to the metro, like in Penn Station.",
         catchmentOverride: terminus_catchment*60,
         transferRadiusMultiplier: 1.5,
